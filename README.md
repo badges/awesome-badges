@@ -165,5 +165,5 @@ includes Shields-related and non-Shields-related resources._
 
 ### Achievement badges
 
-- [Parchment Award Digital Badges](https://community.instructure.com/en/categories/parchment-digital-badges) &ndash; A service for creating verifiable
+- [Parchment Award Digital Badges](https://community.instructure.com/en/instructure/categories/parchment-digital-badges) &ndash; A service for creating verifiable
   achievement badges, based on the Open Badges specification.
