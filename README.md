@@ -46,9 +46,7 @@ includes Shields-related and non-Shields-related resources._
   Needs no server widget setting, bot or token.
 - [MCP Budget](https://api.neomorphic.io/api/lab/v1/mcp-budget-badge.svg?tools=3&write=0&tokens=850) &ndash;
   SVG badge for a public MCP server: tool count, write-tool count, estimated
-  tokens, and a compact, lean, heavy, or bloated grade. Pass `url` to probe a
-  Streamable HTTP server, or pass `tools`, `write`, and `tokens` for an instant
-  badge.
+  tokens, and a compact, lean, heavy, or bloated grade.
 
 ### Badge tools
 
