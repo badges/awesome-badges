@@ -44,6 +44,9 @@ includes Shields-related and non-Shields-related resources._
 - [disdex Discord badges](https://disdex.io/tools/badge) &ndash; Member count,
   online count and 30-day growth chart badges for public Discord servers.
   Needs no server widget setting, bot or token.
+- [12happy status page badges](https://www.12hpy.com/tools/status-badge?utm_source=awesome-badges&utm_medium=github-list) &ndash; Live status
+  and uptime (7, 30 or 90 days) badges for a 12happy status page or one of its
+  components, as Markdown or HTML. The free plan includes one status page.
 
 ### Badge tools
 
