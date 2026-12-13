@@ -45,9 +45,7 @@ includes Shields-related and non-Shields-related resources._
   online count and 30-day growth chart badges for public Discord servers.
   Needs no server widget setting, bot or token.
 - [terminal-shields](https://terminal-shields.vercel.app) &ndash; Shields.io-compatible
-  badge service that renders the same routes as terminal prompt lines
-  (`$ npm: v1.2.3 █`), with amber, green and cyan themes and Shields query
-  parameters (`?label=`, `?color=`, `?logo=`).
+  badge service that renders badges as terminal prompt lines.
 
 ### Badge tools
 
