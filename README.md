@@ -44,6 +44,9 @@ includes Shields-related and non-Shields-related resources._
 - [disdex Discord badges](https://disdex.io/tools/badge) &ndash; Member count,
   online count and 30-day growth chart badges for public Discord servers.
   Needs no server widget setting, bot or token.
+- [AutoHorse](https://autohorse.top/en/guides/github-readme-stats-alternative) &ndash;
+  Edge-cached Swiss spec-sheet SVG badges, GitHub profile/repo cards, and
+  zero-OAuth 2026 annual receipts in 4 themes on Cloudflare Workers.
 
 ### Badge tools
 
