@@ -44,6 +44,9 @@ includes Shields-related and non-Shields-related resources._
 - [disdex Discord badges](https://disdex.io/tools/badge) &ndash; Member count,
   online count and 30-day growth chart badges for public Discord servers.
   Needs no server widget setting, bot or token.
+- [MCP Budget](https://gist.github.com/epistemedeus/e4ffa91100c3223d071bc0ec9d6b04c1#file-readme-md) &ndash;
+  SVG badge for a public MCP server: tool count, write-tool count, estimated
+  tokens, and a compact, lean, heavy, or bloated grade.
 
 ### Badge tools
 
