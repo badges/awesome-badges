@@ -44,6 +44,11 @@ includes Shields-related and non-Shields-related resources._
 - [disdex Discord badges](https://disdex.io/tools/badge) &ndash; Member count,
   online count and 30-day growth chart badges for public Discord servers.
   Needs no server widget setting, bot or token.
+- [Tianji Daily Pillar badge](https://tianji-ziwei-a26.pages.dev/embed/) &ndash;
+  Live daily SVG badge showing the deterministic Chinese Sexagenary Cycle
+  (Heavenly Stem & Earthly Branch) pillar, solar term, and Five Element with
+  `lang` (`en`, `zh-cn`, `zh-tw`) and `theme` (`dark`, `light`) options. No API
+  key or account required.
 
 ### Badge tools
 
