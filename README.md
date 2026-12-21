@@ -18,21 +18,19 @@ includes Shields-related and non-Shields-related resources._
 - [PlayBadges](https://playbadges.pavi2410.me) &ndash; Show off your Play Store™ app's downloads and ratings in your repo
 - [AwesomeTime](https://awesometime.vercel.app) &ndash; Zero-dependency SVG
   generator for year-progress bars and date countdowns, with a live-ticking
-  seconds digit, 3 styles, custom colors/fonts, and English/Korean locales.
+  seconds digit.
 - [badge.fury.io](https://badge.fury.io) &ndash; Service for version badges of packages like PyPI, npm, RubyGems, etc.
 - [dependents.info](https://dependents.info) &ndash; Showcase GitHub repository's network dependents with a badge and image.
 - [BadgeSize.com](https://badgesize.com) &ndash; Display the size of any file accessible on GitHub, npm, a CDN service, or hosted elsewhere.
 - [shieldcn](https://shieldcn.dev) &ndash; Shields.io alternative that
-  renders badges as shadcn/ui Button components via Satori. Supports npm,
-  GitHub, Discord, Reddit, and more with dark/light mode, multiple variants,
-  and 40k+ icons.
+  renders badges as shadcn/ui Button components via Satori.
 - [PolicyChecks](https://github.com/reponomics/PolicyChecks) &ndash; Badges for
   GitHub repository settings that public APIs can't see, such as whether
   signed commits, SHA pinning, or pull requests are required on the default
   branch.
 - [github-contrib-globe-badge](https://github.com/turbolego/github-contrib-globe-badge) – 3D WebGL globe badge visualizing GitHub contributions by location using cobe, free on GitHub Pages.
 - [b59.link view counter](https://b59.link/tools/view-counter) &ndash; Page-view count badge for a website, blog
-  post or docs page, fed by a small tag on the site. No account or cookies.
+  post or docs page, fed by a small tag on the site.
 - [Devtoolwatch badges](https://index.devtoolwatch.com/badges/) &ndash; Weekly rank badges for the AI
   developer tools Devtoolwatch tracks, showing each tool's place in its category by new GitHub stars
   and npm/PyPI download growth.
@@ -43,7 +41,6 @@ includes Shields-related and non-Shields-related resources._
   Changelog and links to a report with a fix for each issue.
 - [disdex Discord badges](https://disdex.io/tools/badge) &ndash; Member count,
   online count and 30-day growth chart badges for public Discord servers.
-  Needs no server widget setting, bot or token.
 - [terminal-shields](https://terminal-shields.vercel.app) &ndash; Shields.io-compatible
   badge service that renders badges as terminal prompt lines.
 
@@ -68,8 +65,6 @@ includes Shields-related and non-Shields-related resources._
 
 - [svg-to-image-proxy](https://github.com/badges/svg-to-image-proxy) &ndash;
   Rasterizing proxy based on Node and Puppeteer which can be hosted on Vercel.
-  (Since 2019 this code has been used to run `raster.shields.io`, however it's
-  about to be deprecated in favor of [squint](https://github.com/badges/squint/).)
 - [squint](https://github.com/badges/squint/) &ndash; Rasterizing proxy based on
   Rust and [libcairo](https://www.cairographics.org/).
 
