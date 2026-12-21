@@ -43,6 +43,8 @@ includes Shields-related and non-Shields-related resources._
   online count and 30-day growth chart badges for public Discord servers.
 - [terminal-shields](https://terminal-shields.vercel.app) &ndash; Shields.io-compatible
   badge service that renders badges as terminal prompt lines.
+- [x402 check](https://solpulsedata.duckdns.org/badge/report?url=https%3A%2F%2Fsolpulsedata.duckdns.org%2Fv1%2Fprice) &ndash; Live
+  pass, warn or fail badge for x402 paid API endpoints.
 
 ### Badge tools
 
