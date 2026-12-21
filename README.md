@@ -43,6 +43,7 @@ includes Shields-related and non-Shields-related resources._
   online count and 30-day growth chart badges for public Discord servers.
 - [terminal-shields](https://terminal-shields.vercel.app) &ndash; Shields.io-compatible
   badge service that renders badges as terminal prompt lines.
+- [Repobeats](https://repobeats.axiom.co/) &ndash; Repository analytics graphs for GitHub READMEs, showing stars, forks, contributors, and commit activity over time.
 
 ### Badge tools
 
