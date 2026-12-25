@@ -142,6 +142,10 @@ includes Shields-related and non-Shields-related resources._
   project by one of its creators.
 - [Shields badge specification](https://github.com/badges/shields/blob/master/spec/SPECIFICATION.md)
   &ndash; Visual design specification for Shields.
+- [1.6B Requests a Month on $18K Ever Raised: Inside GitHub's Badge Duo](https://x.com/opendeernet/status/2135547331785498652)
+  _(Dec. 23, 2026)_ &ndash; OpenDeer traces how Shields.io and Simple Icons
+  came to power README badges across GitHub and how volunteers keep both
+  projects running.
 
 ### Talks
 
