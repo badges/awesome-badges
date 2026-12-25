@@ -45,6 +45,7 @@ includes Shields-related and non-Shields-related resources._
   badge service that renders badges as terminal prompt lines.
 - [x402 check](https://solpulsedata.duckdns.org/badge/report?url=https%3A%2F%2Fsolpulsedata.duckdns.org%2Fv1%2Fprice) &ndash; Live
   pass, warn or fail badge for x402 paid API endpoints.
+- [buymeatokens](https://buymeatokens.com) &ndash; Live SVG badge showing how much support a project has received for its AI tool costs.
 
 ### Badge tools
 
