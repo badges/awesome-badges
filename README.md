@@ -7,6 +7,11 @@ A curated collection of awesome things related to status badges.
 _While this list is maintained by members of the Shields core team, it
 includes Shields-related and non-Shields-related resources._
 
+New projects must have been publicly available for at least three months
+and be in use in at least three independent public repositories.
+See the [inclusion guidelines](CONTRIBUTING.md#guidelines-for-inclusion)
+before submitting a project.
+
 ### Dynamic badge services
 
 - [Shields.io](https://shields.io/) &ndash; Original home of the badges,
